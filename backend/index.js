@@ -6,7 +6,7 @@ require("./db/connectDB");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-
+app.use(express.static("public"));
 // import routes
 const userRoutes = require("./routes/users");
 const categoryRoutes = require("./routes/category");
